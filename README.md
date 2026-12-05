@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/global-error-handler)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Error Handling` `Stability` `Logs` `Bot` `Code`
+`Discord` `discord.js` `Error Handling` `Stability` `Logs` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in an `errors.js` file next to `index.js` and import it at the top of `index.js`: `const { safeReply } = require('./errors');`
