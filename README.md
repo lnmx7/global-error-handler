@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/global-error-handler)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Error Handling` `Stability` `Logs` `Bot` `Code`
 
 ## 🚀 Setup
