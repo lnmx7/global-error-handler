@@ -2,7 +2,7 @@
 
 > Keeps the bot from crashing on unexpected errors, logs them, and replies to the member politely instead of leaving “The application did not respond” when a command fails.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/global-error-handler)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/global-error-handler)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Error Handling` `Stability` `Logs` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`errors.js`](errors.js).
 يمنع البوت من التوقف عند أي خطأ غير متوقع، ويسجّل الأخطاء، ويرد على العضو برسالة مهذبة بدل ما يطلع (التطبيق لم يستجب) لو فشل أمر.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/global-error-handler/releases)
